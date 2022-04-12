@@ -126,3 +126,70 @@
 | Click  | Drag&Drop  |  Ввод текста | Всего  |   
 |--------|------------|--------------|--------|
 |    3   |     0      |    0         |    3   |
+
+# Сравнение разработанного проекта и аналога
+
+<table>
+  <tbody>
+     <tr>
+        <th></th>
+        <th  colspan="4" scope="col">Разработанное приложение</th>
+        <th  colspan="4" scope="col">Аналог</th>
+     </tr>
+     <tr>
+        <th scope="raw">Действие</th>
+        <th>Click</th>
+        <th>Drag&Drop</th>
+        <th>Ввод текста</th>
+        <th>Всего</th>
+        <th>Click</th>
+        <th>Drag&Drop</th>
+        <th>Ввод текста</th>
+        <th>Всего</th>
+     </tr>
+     <tr>
+        <th scope="raw">Многопользовательская игра</th>
+        <th>5</th>
+        <th>20</th>
+        <th>2</th>
+        <th>27</th>
+        <th>4</th>
+        <th>20</th>
+        <th>0</th>
+        <th>24</th>
+     </tr>
+     <tr>
+        <th scope="raw">Однопользовательская игра игра</th>
+        <th>3</th>
+        <th>20</th>
+        <th>1</th>
+        <th>14</th>
+        <th>3</th>
+        <th>10</th>
+        <th>0</th>
+        <th>13</th>
+     </tr>
+     <tr>
+        <th scope="raw">Просмотр статистики</th>
+        <th>1</th>
+        <th>0</th>
+        <th>0</th>
+        <th>1</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+     </tr>
+     <tr>
+        <th scope="raw">Изменение настроек</th>
+        <th>3</th>
+        <th>0</th>
+        <th>0</th>
+        <th>3</th>
+        <th>3</th>
+        <th>0</th>
+        <th>0</th>
+        <th>3</th>
+     </tr>
+  </tbody>
+</table>
